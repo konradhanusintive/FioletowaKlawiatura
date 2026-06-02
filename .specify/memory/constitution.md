@@ -80,7 +80,7 @@ allowing the keyboard's signature feature — many selectable layouts — to gro
 
 ## Technology Constraints
 
-- **Frontend**: JavaScript.
+- **Frontend**: React (JavaScript).
 - **Backend**: Java.
 - **Packaging & Runtime**: Docker for all services.
 - **Unit Testing**: Jest, enforced at 100% coverage.
@@ -115,4 +115,4 @@ All pull requests and reviews MUST verify compliance with the principles above. 
 deviation MUST be documented and justified; unjustified complexity or skipped quality
 gates MUST be rejected.
 
-**Version**: 1.0.0 | **Ratified**: 2026-06-02 | **Last Amended**: 2026-06-02
+**Version**: 1.1.0 | **Ratified**: 2026-06-02 | **Last Amended**: 2026-06-02
