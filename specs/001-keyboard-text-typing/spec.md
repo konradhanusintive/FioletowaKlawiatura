@@ -8,6 +8,12 @@
 
 **Input**: User description: "JIRA K-001 — Create the first version of my program. It must be a keyboard. Everything must work. Text that I pass in must drive my keyboard and show how it clicks." (with README context: a fully functional purple keyboard)
 
+## Clarifications
+
+### Session 2026-06-02
+
+- Q: Is User Story 3 (provide and reset the input text) in scope for v1? → A: No — remove it. The reset/clear capability is dropped from this version.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Type passed text and watch the keys being pressed (Priority: P1)
@@ -48,22 +54,6 @@ punctuation) is rendered and visually distinct.
 
 ---
 
-### User Story 3 - Provide and reset the input text (Priority: P3)
-
-A user can enter text, run the playback, and then clear/replace it to run again with different
-text.
-
-**Why this priority**: Convenience for repeated demos; the product is usable without reset by
-reloading, so this is the lowest priority for v1.
-
-**Independent Test**: Run playback once, reset, enter new text, and confirm the keyboard replays
-cleanly with the new input and the previous output is cleared.
-
-**Acceptance Scenarios**:
-
-1. **Given** a completed playback, **When** the user resets, **Then** the output area is cleared and no keys remain highlighted.
-2. **Given** existing text in the input, **When** the user replaces it and runs again, **Then** the keyboard plays back the new text from the start.
-
 ### Edge Cases
 
 - What happens when the submitted text is empty? The system performs no key presses and leaves the output empty.
@@ -82,9 +72,8 @@ cleanly with the new input and the previous output is cleared.
 - **FR-005**: System MUST handle repeated characters by highlighting the same key for each occurrence.
 - **FR-006**: System MUST skip characters that have no corresponding key on the keyboard and continue with the remaining characters, indicating which characters were skipped.
 - **FR-007**: System MUST allow the user to start playback of the supplied text.
-- **FR-008**: System MUST allow the user to clear/reset the input and output so a new text can be played back.
-- **FR-009**: System MUST leave no key highlighted and show an empty output before any text is submitted.
-- **FR-010**: System MUST treat empty input as a no-op (no highlighting, empty output).
+- **FR-008**: System MUST leave no key highlighted and show an empty output before any text is submitted.
+- **FR-009**: System MUST treat empty input as a no-op (no highlighting, empty output).
 
 ### Key Entities *(include if feature involves data)*
 

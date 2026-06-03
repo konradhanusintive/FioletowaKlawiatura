@@ -1,0 +1,110 @@
+:root {
+  --purple-dark: #4a148c;
+  --purple-main: #7b1fa2;
+  --purple-light: #ce93d8;
+  --purple-highlight: #e1bee7;
+  --purple-bg: #f3e5f5;
+  --text-on-purple: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--purple-bg);
+  color: #1a1a1a;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app h1 {
+  color: var(--purple-dark);
+  text-align: center;
+}
+
+.text-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.text-input input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--purple-main);
+  border-radius: 6px;
+}
+
+.text-input button {
+  padding: 0.5rem 1.25rem;
+  background: var(--purple-main);
+  color: var(--text-on-purple);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.text-input button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.output-display {
+  min-height: 3rem;
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  background: #fff;
+  border: 2px solid var(--purple-light);
+  border-radius: 6px;
+}
+
+.output-display__skipped {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #b71c1c;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.keyboard__row {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.key {
+  min-width: 2.5rem;
+  height: 2.75rem;
+  padding: 0 0.5rem;
+  background: var(--purple-main);
+  color: var(--text-on-purple);
+  border: 2px solid var(--purple-dark);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.key[data-testid='key-key-space'] {
+  min-width: 12rem;
+}
+
+.key--highlighted {
+  background: var(--purple-highlight);
+  color: var(--purple-dark);
+  transform: scale(1.05);
+  box-shadow: 0 0 8px var(--purple-light);
+}

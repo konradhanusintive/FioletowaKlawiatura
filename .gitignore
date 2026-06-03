@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env*
+
+# Java
+target/
+*.class
+*.jar
+.gradle/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/

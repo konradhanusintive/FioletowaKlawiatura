@@ -1,0 +1,13 @@
+node_modules/
+.git/
+.gitignore
+coverage/
+test-results/
+playwright-report/
+*.log
+.env*
+.DS_Store
+target/
+.specify/
+specs/
+.cursor/
